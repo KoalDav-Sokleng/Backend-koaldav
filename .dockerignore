@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!build.gradle
+!gradlew
+!gradle/
+!gradle/**
+!src/
+!src/**

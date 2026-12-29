@@ -14,7 +14,7 @@ import java.util.Date;
 @Component
 public class JwtUtil {
 
-    @Value("${jwt.secret:change-this-to-a-long-random-secret-key-min-32-chars}")
+    @Value("${jwt.secret}")
     private String secret;
 
     @Value("${jwt.expiration-ms:86400000}")

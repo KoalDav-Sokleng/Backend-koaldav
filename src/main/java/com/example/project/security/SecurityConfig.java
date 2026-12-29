@@ -71,6 +71,7 @@ public class SecurityConfig {
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers(
+                                "/actuator/health",
                                 "/api/auth/register",
                                 "/api/auth/login",
                                 "/api/auth/verify-login-otp",
